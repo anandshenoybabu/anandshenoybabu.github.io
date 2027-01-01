@@ -202,3 +202,6 @@ table{width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.5}th,td
  .regime-cards strong{font-size:.78rem;overflow-wrap:anywhere}
  .regime-cards p{font-size:.76rem}
 }
+
+@media(min-width:761px){.cards .cover{min-height:260px}}
+@media(max-width:480px){.cards .cover{min-height:230px}}
